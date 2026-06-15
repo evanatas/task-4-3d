@@ -1,0 +1,16 @@
+# Синтетический датасет — генерируется скриптом make_synthetic_poss.py
+poss/
+
+# Кэш препроцессинга (KDTree и т.п.) и временные/скретч-логи
+logs/
+
+# TensorBoard event-файлы обучения; чекпоинт кладём отдельно как артефакт
+poss_logs/
+train_log/
+**/*.tfevents*
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
